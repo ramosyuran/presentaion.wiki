@@ -1,6 +1,7 @@
 # Terminal
 
-- est un programme qui ouvre une console dans une interface graphique, il permet de lancer des commandes.
+ - est un programme qui ouvre une console dans une interface graphique, il permet de lancer des commandes. Certaines applications sont beaucoup plus rapides à exécuter en lignes de commande, comme l'installation d'application.
+Pour effectuer une ou plusieurs opérations, pour se déplacer dans un autre dossier. Par example si un bug survient dans un programme, le mode graphique, par souci de simplicité, n'affiche aucune information pour trouver le problème. Dans ce cas, lancer un programme en mode console permet de récupérer ces informations. Sans oublier que si vous constatez des problèmes dans votre système , les commandes s'avèrent indispensables
 
 ## Pourquoi le Terminal
  - parce que il est plus simple de taper une commande que d'effectuer des manipulations demandant, beaucoup de clics de souris dans une interface graphique. C'est aussi un moyen plus simple pour expliquer comment faire quelque chose à quelqu'un, puisque il suffit d'indiquer la commande et non la suite de clics à effectuer sur l'interface graphique.
