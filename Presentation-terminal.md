@@ -6,7 +6,8 @@
  - Par example si un bug survient dans un programme, le mode graphique, par souci de simplicité, n'affiche aucune information pour trouver le problème. Dans ce cas, lancer un programme en mode console permet de récupérer ces informations. Sans oublier que si vous constatez des problèmes dans votre système , les commandes s'avèrent indispensables
 
 ## Pourquoi le Terminal
- - parce que il est plus simple de taper une commande que d'effectuer des manipulations demandant, beaucoup de clics de souris dans une interface graphique. C'est aussi un moyen plus simple pour expliquer comment faire quelque chose à quelqu'un, puisque il suffit d'indiquer la commande et non la suite de clics à effectuer sur l'interface graphique.
+ - parce que il est plus simple de taper une commande que d'effectuer des manipulations demandant, beaucoup de clics de souris dans une interface graphique. 
+ - C'est aussi un moyen plus simple pour expliquer comment faire quelque chose à quelqu'un, puisque il suffit d'indiquer la commande et non la suite de clics à effectuer sur l'interface graphique.
 
 ## Passer votre commande!
   -  L'utilisation est assez simple, tapez une commande (ou copiez-collez) et faites Entrée (clavier) pour l'exécuter.
